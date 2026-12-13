@@ -1,5 +1,45 @@
 [
   {
+    "id": "cceb98df-0366-5c61-9f34-7b6bbee20e8f",
+    "title": "Exploring critical intervention features and trial processes in the evaluation of sensory integration therapy for autistic children",
+    "year": 2024,
+    "author": "Randell et al.",
+    "design": "Process evaluation",
+    "age": "Primary-school children (parent trial)",
+    "strategy": "Sensory integration therapy",
+    "population": "Autism and sensory differences",
+    "access": "Archived PDF",
+    "summary": "Interviews and trial records examine how sensory integration therapy was delivered and experienced in SenITA.",
+    "preview": {
+      "kind": "image",
+      "url": "../thumbnails/cceb98df-0366-5c61-9f34-7b6bbee20e8f.jpg",
+      "alt": "First page of the published paper",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://wrap.warwick.ac.uk/id/eprint/183466/1/s13063-024-07957-6.pdf",
+      "changes": "First page rendered as a reduced-resolution image"
+    }
+  },
+  {
+    "id": "7a4f78ee-07ee-534a-bae5-43c638e67288",
+    "title": "Sensory integration therapy versus usual care for sensory processing difficulties in autism spectrum disorder in children: study protocol for a pragmatic randomised controlled trial",
+    "year": 2019,
+    "author": "Randell et al.",
+    "design": "Trial protocol",
+    "age": "4–11 years (eligibility)",
+    "strategy": "Sensory integration therapy",
+    "population": "Autism and sensory differences",
+    "access": "Archived PDF",
+    "summary": "Study focus: Planned behavioral, adaptive, and social outcomes.",
+    "preview": {
+      "kind": "image",
+      "url": "../thumbnails/7a4f78ee-07ee-534a-bae5-43c638e67288.jpg",
+      "alt": "First page of the published paper",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://link.springer.com/content/pdf/10.1186/s13063-019-3205-y.pdf",
+      "changes": "First page rendered as a reduced-resolution image"
+    }
+  },
+  {
     "id": "a7f4129a-cdd3-5e53-8e5b-94b0f94c6064",
     "title": "Sensory integration therapy for children with autism and sensory processing difficulties: the SenITA RCT",
     "year": 2022,
@@ -7,6 +47,8 @@
     "design": "Randomized controlled trial",
     "age": "4–11 years (trial eligibility)",
     "strategy": "Sensory integration therapy",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Open full text",
+    "summary": "Study focus: Behavior, adaptive skills and socialization."
   }
 ]

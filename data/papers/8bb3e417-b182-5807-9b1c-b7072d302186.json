@@ -1,0 +1,25 @@
+{
+  "id": "8bb3e417-b182-5807-9b1c-b7072d302186",
+  "title": "Pilot study: efficacy of sensory integration therapy for Japanese children with high-functioning autism spectrum disorder",
+  "year": 2014,
+  "author": "Iwanaga et al.",
+  "design": "Nonrandomized pilot study",
+  "age": "Mean 4 years 8 months at start",
+  "strategy": "Sensory integration therapy",
+  "population": "Autism and sensory differences",
+  "outcome": "Sensory, motor, and developmental assessment outcomes",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/23893373/",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "603c77cd-e3c1-56e1-a0fc-5fcf1932d190",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23893373/"
+    }
+  ],
+  "identifiers": {
+    "pmid": "23893373"
+  },
+  "access": "Publisher access",
+  "summary": "Study focus: Sensory, motor, and developmental assessment outcomes."
+}

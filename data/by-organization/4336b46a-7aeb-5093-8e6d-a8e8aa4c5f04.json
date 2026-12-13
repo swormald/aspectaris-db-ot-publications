@@ -1,5 +1,25 @@
 [
   {
+    "id": "e7931d96-2507-55aa-abb0-989caa1d22b3",
+    "title": "An Integrated Ayres Sensory Integration® and CO-OP Approach for Children with Autism: A Randomized Controlled Trial",
+    "year": 2026,
+    "author": "Çorakcı Yazıcıoğlu and Bumin",
+    "design": "Randomized controlled trial",
+    "age": "7–11 years",
+    "strategy": "Ayres Sensory Integration",
+    "population": "Autism and sensory differences",
+    "access": "Archived PDF",
+    "summary": "Compares sensory integration alone with sensory integration plus a goal-focused occupational therapy approach for children ages 7–11.",
+    "preview": {
+      "kind": "image",
+      "url": "../thumbnails/e7931d96-2507-55aa-abb0-989caa1d22b3.jpg",
+      "alt": "First page of the published paper",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.mdpi.com/2227-9067/13/11/1562/pdf",
+      "changes": "First page rendered as a reduced-resolution image"
+    }
+  },
+  {
     "id": "78a2350c-2748-52e5-9b1f-aa4c03c1c820",
     "title": "Occupational Therapy Using Sensory Integration for Enhancing Occupational Performance in Children with Autism",
     "year": 2025,
@@ -7,6 +27,20 @@
     "design": "Randomized controlled trial",
     "age": "3–10 years",
     "strategy": "Sensory integration therapy",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Occupational performance."
+  },
+  {
+    "id": "b2f0b8cd-7fea-5d99-b567-c9dd1f56f4b0",
+    "title": "The Effect of Sensory Integration Therapy on Occupational Performance in Children With Autism",
+    "year": 2018,
+    "author": "Kashefimehr et al.",
+    "design": "Controlled intervention study",
+    "age": "3–8 years",
+    "strategy": "Sensory integration therapy",
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Functional occupational performance and sensory profile."
   }
 ]

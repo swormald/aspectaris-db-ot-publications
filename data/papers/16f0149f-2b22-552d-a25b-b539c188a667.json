@@ -1,0 +1,25 @@
+{
+  "id": "16f0149f-2b22-552d-a25b-b539c188a667",
+  "title": "Weighted Vests for Children with Autism",
+  "year": 2010,
+  "author": "Sandra Hodgetts",
+  "design": "Doctoral thesis",
+  "age": "3–10 years",
+  "strategy": "Weighted vest",
+  "population": "Autism and sensory differences",
+  "outcome": "Classroom participation, behavior, and heart rate",
+  "source": "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-AEU-907&oclc_number=502959844&op=pdf",
+  "pdf": "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-AEU-907&oclc_number=502959844&op=pdf",
+  "organizations": [
+    {
+      "id": "64761300-3ae8-5d9d-899b-2071b8d67d26",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-AEU-907&oclc_number=502959844&op=pdf"
+    }
+  ],
+  "identifiers": {
+    "registry": "TC-AEU-907"
+  },
+  "access": "Source PDF",
+  "summary": "Study focus: Classroom participation, behavior, and heart rate."
+}

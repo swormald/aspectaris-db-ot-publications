@@ -8,7 +8,7 @@
   "strategy": "Sensory integration therapy",
   "population": "Autism and sensory differences",
   "outcome": "Behavior, adaptive skills and socialization",
-  "source": "https://pubmed.ncbi.nlm.nih.gov/35766242/",
+  "source": "https://www.ncbi.nlm.nih.gov/books/NBK581603/",
   "pdf": null,
   "organizations": [
     {
@@ -19,5 +19,8 @@
   ],
   "identifiers": {
     "pmid": "35766242"
-  }
+  },
+  "access": "Open full text",
+  "study": "SenITA",
+  "summary": "Study focus: Behavior, adaptive skills and socialization."
 }

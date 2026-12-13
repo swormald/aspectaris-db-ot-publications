@@ -1,5 +1,17 @@
 [
   {
+    "id": "ebf89d45-8178-518d-a599-38a58515e891",
+    "title": "A systematic review of Ayres Sensory Integration intervention for children with autism",
+    "year": 2019,
+    "author": "Schoen et al.",
+    "design": "Systematic review",
+    "age": "Children",
+    "strategy": "Ayres Sensory Integration",
+    "population": "Autism and sensory differences",
+    "access": "Open full text",
+    "summary": "Study focus: Participation and functional outcomes."
+  },
+  {
     "id": "b0777d8a-e845-556d-aebf-5796c74ab2f5",
     "title": "An intervention for sensory difficulties in children with autism: a randomized trial",
     "year": 2014,
@@ -7,7 +19,21 @@
     "design": "Randomized controlled trial",
     "age": "4–8 years",
     "strategy": "Ayres Sensory Integration",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Open full text",
+    "summary": "Study focus: Daily living and individualized goals."
+  },
+  {
+    "id": "4b6c735f-a718-5dfa-962f-543a28994c87",
+    "title": "A Comparative Trial of Occupational Therapy Using Ayres Sensory Integration and Applied Behavior Analysis Interventions for Autistic Children",
+    "year": 2025,
+    "author": "Schaaf et al.",
+    "design": "Comparative randomized trial",
+    "age": "Children",
+    "strategy": "Ayres Sensory Integration",
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Individualized goals and daily living skills."
   },
   {
     "id": "0f5d06b3-683f-5139-9016-8a44532b8f50",
@@ -17,6 +43,8 @@
     "design": "Feasibility study",
     "age": "4–8 years",
     "strategy": "Ayres Sensory Integration",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Feasibility and fidelity."
   }
 ]

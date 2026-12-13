@@ -1,0 +1,25 @@
+{
+  "id": "b2f0b8cd-7fea-5d99-b567-c9dd1f56f4b0",
+  "title": "The Effect of Sensory Integration Therapy on Occupational Performance in Children With Autism",
+  "year": 2018,
+  "author": "Kashefimehr et al.",
+  "design": "Controlled intervention study",
+  "age": "3–8 years",
+  "strategy": "Sensory integration therapy",
+  "population": "Autism and sensory differences",
+  "outcome": "Functional occupational performance and sensory profile",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/29281930/",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "4336b46a-7aeb-5093-8e6d-a8e8aa4c5f04",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29281930/"
+    }
+  ],
+  "identifiers": {
+    "pmid": "29281930"
+  },
+  "access": "Publisher access",
+  "summary": "Study focus: Functional occupational performance and sensory profile."
+}

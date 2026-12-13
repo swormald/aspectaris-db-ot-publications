@@ -1,0 +1,25 @@
+{
+  "id": "a219b58b-54b8-5fc6-bc81-999c798571f5",
+  "title": "The use of multisensory environments in children and adults with autism spectrum disorder: A systematic review",
+  "year": 2025,
+  "author": "Leonardi et al.",
+  "design": "Systematic review",
+  "age": "Children and adults",
+  "strategy": "Multisensory environment",
+  "population": "Autism and sensory differences",
+  "outcome": "Behavioral and other reported outcomes across studies",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255839/",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "18352bac-71f9-58cd-a771-5d96e2e0cbbe",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255839/"
+    }
+  ],
+  "identifiers": {
+    "pmid": "40087858"
+  },
+  "access": "Open full text",
+  "summary": "Study focus: Behavioral and other reported outcomes across studies."
+}

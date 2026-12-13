@@ -1,0 +1,31 @@
+{
+  "id": "737325de-8c02-5cf6-83f9-c963e6370e8b",
+  "title": "Feasibility of a Sensory-Adapted Dental Environment for Children With Autism",
+  "year": 2015,
+  "author": "Cermak et al.",
+  "design": "Feasibility analysis",
+  "age": "6–12 years",
+  "strategy": "Environmental modification",
+  "population": "Autistic and typically developing children",
+  "outcome": "Feasibility of recruitment, measures, and study procedures",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4453036/",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "4f3a6d72-744d-5840-933f-826cfb347b8b",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4453036/"
+    },
+    {
+      "id": "b07244e3-65f3-508a-a97f-171afa993844",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4453036/"
+    }
+  ],
+  "identifiers": {
+    "doi": "10.5014/ajot.2015.013714"
+  },
+  "access": "Open full text",
+  "study": "Sensory-adapted dental environment pilot",
+  "summary": "Study focus: Feasibility of recruitment, measures, and study procedures."
+}

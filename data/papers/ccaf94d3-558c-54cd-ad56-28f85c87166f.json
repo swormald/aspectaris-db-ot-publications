@@ -8,7 +8,7 @@
   "strategy": "Multisensory environment",
   "population": "Autism and sensory differences",
   "outcome": "Responses to control of sensory equipment",
-  "source": "https://orca.cardiff.ac.uk/id/eprint/144111/",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9340127/",
   "pdf": "https://orca.cardiff.ac.uk/id/eprint/144111/2/13623613211050176.pdf",
   "organizations": [
     {
@@ -19,5 +19,7 @@
   ],
   "identifiers": {
     "pmid": "34693744"
-  }
+  },
+  "access": "Source PDF",
+  "summary": "Study focus: Responses to control of sensory equipment."
 }

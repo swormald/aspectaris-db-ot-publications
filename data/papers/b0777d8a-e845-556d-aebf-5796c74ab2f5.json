@@ -8,7 +8,7 @@
   "strategy": "Ayres Sensory Integration",
   "population": "Autism and sensory differences",
   "outcome": "Daily living and individualized goals",
-  "source": "https://link.springer.com/article/10.1007/s10803-013-1983-8",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4057638/",
   "pdf": null,
   "organizations": [
     {
@@ -19,5 +19,7 @@
   ],
   "identifiers": {
     "pmid": "24214165"
-  }
+  },
+  "access": "Open full text",
+  "summary": "Study focus: Daily living and individualized goals."
 }

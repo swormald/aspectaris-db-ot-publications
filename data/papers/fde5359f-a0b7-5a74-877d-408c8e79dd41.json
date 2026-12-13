@@ -1,0 +1,46 @@
+{
+  "id": "fde5359f-a0b7-5a74-877d-408c8e79dd41",
+  "title": "Virtual Reality-Based Versus Traditional Teaching Approaches in the Oral Hygiene Education of Children with Autism Spectrum Disorder",
+  "year": 2025,
+  "author": "Fallea et al.",
+  "design": "Randomized controlled trial",
+  "age": "10–14 years",
+  "strategy": "Environmental modification",
+  "population": "Autism and sensory differences",
+  "outcome": "Oral hygiene learning and practices using virtual reality",
+  "source": "https://www.mdpi.com/2077-0383/14/16/5795",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "a266cbf6-e5f3-5dff-b5d4-ed8cc7a736d5",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://www.mdpi.com/2077-0383/14/16/5795"
+    },
+    {
+      "id": "3e9344c2-f49e-573b-8883-c5f04ade5d6f",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://www.mdpi.com/2077-0383/14/16/5795"
+    }
+  ],
+  "identifiers": {
+    "pmid": "40869621"
+  },
+  "access": "Archived PDF",
+  "pdf_asset": {
+    "path": "data/pdfs/oasi-vr.pdf",
+    "source": "https://www.mdpi.com/2077-0383/14/16/5795/pdf?version=1755270610",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "f9129d49e8ab1b7787f3e133f41065eeb13ec3cd340ff33948e5ffaa382883d1",
+    "changes": "None"
+  },
+  "summary": "Compares virtual reality and traditional instruction for home oral hygiene in autistic children ages 10–14.",
+  "preview": {
+    "kind": "image",
+    "url": "../thumbnails/fde5359f-a0b7-5a74-877d-408c8e79dd41.jpg",
+    "alt": "First page of the published paper",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.mdpi.com/2077-0383/14/16/5795/pdf?version=1755270610",
+    "changes": "First page rendered as a reduced-resolution image"
+  }
+}

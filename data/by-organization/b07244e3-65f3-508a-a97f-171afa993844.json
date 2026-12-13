@@ -7,6 +7,32 @@
     "design": "Randomized crossover trial",
     "age": "6–12 years",
     "strategy": "Environmental modification",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Open full text",
+    "summary": "Study focus: Distress during dental visits."
+  },
+  {
+    "id": "737325de-8c02-5cf6-83f9-c963e6370e8b",
+    "title": "Feasibility of a Sensory-Adapted Dental Environment for Children With Autism",
+    "year": 2015,
+    "author": "Cermak et al.",
+    "design": "Feasibility analysis",
+    "age": "6–12 years",
+    "strategy": "Environmental modification",
+    "population": "Autistic and typically developing children",
+    "access": "Open full text",
+    "summary": "Study focus: Feasibility of recruitment, measures, and study procedures."
+  },
+  {
+    "id": "8902fb14-b2f0-52f0-950e-0226721e0a35",
+    "title": "Sensory Adapted Dental Environments to Enhance Oral Care for Children with Autism Spectrum Disorders: A Randomized Controlled Pilot Study",
+    "year": 2015,
+    "author": "Cermak et al.",
+    "design": "Randomized crossover pilot",
+    "age": "6–12 years",
+    "strategy": "Environmental modification",
+    "population": "Autistic and typically developing children",
+    "access": "Open full text",
+    "summary": "A 44-child pilot compared routine dental cleanings in standard and sensory-adapted dental rooms."
   }
 ]

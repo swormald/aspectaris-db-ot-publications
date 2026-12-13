@@ -8,7 +8,7 @@
   "strategy": "Environmental modification",
   "population": "Autism and sensory differences",
   "outcome": "Distress during dental visits",
-  "source": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2805513",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238943/",
   "pdf": null,
   "organizations": [
     {
@@ -24,5 +24,7 @@
   ],
   "identifiers": {
     "publisherRecord": "2805513"
-  }
+  },
+  "access": "Open full text",
+  "summary": "Study focus: Distress during dental visits."
 }

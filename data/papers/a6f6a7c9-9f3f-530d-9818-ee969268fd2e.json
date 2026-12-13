@@ -8,7 +8,7 @@
   "strategy": "Evidence review",
   "population": "Autism and sensory differences",
   "outcome": "Sensory techniques and environmental adaptations",
-  "source": "https://pubmed.ncbi.nlm.nih.gov/29280714/",
+  "source": "https://journals.sagepub.com/doi/full/10.5014/ajot.2018.029413",
   "pdf": null,
   "organizations": [
     {
@@ -19,5 +19,7 @@
   ],
   "identifiers": {
     "pmid": "29280714"
-  }
+  },
+  "access": "Publisher access",
+  "summary": "Reviews weighted vests, massage, swinging, and changes to sensory environments for children and youth with sensory integration difficulties."
 }

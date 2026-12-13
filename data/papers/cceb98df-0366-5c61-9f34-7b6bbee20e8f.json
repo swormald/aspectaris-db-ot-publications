@@ -1,0 +1,42 @@
+{
+  "id": "cceb98df-0366-5c61-9f34-7b6bbee20e8f",
+  "title": "Exploring critical intervention features and trial processes in the evaluation of sensory integration therapy for autistic children",
+  "year": 2024,
+  "author": "Randell et al.",
+  "design": "Process evaluation",
+  "age": "Primary-school children (parent trial)",
+  "strategy": "Sensory integration therapy",
+  "population": "Autism and sensory differences",
+  "outcome": "Implementation, fidelity, and participant experience",
+  "source": "https://link.springer.com/article/10.1186/s13063-024-07957-6",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "c6ac129c-c89e-5c45-97dc-b262af00106d",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://link.springer.com/article/10.1186/s13063-024-07957-6"
+    }
+  ],
+  "identifiers": {
+    "pmid": "38368387"
+  },
+  "access": "Archived PDF",
+  "study": "SenITA",
+  "pdf_asset": {
+    "path": "data/pdfs/senita-process.pdf",
+    "source": "https://wrap.warwick.ac.uk/id/eprint/183466/1/s13063-024-07957-6.pdf",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "79bdefdb8e7052092a9cabc18038abf6891a3e1aab0387ad53451cb0ee897d25",
+    "changes": "None"
+  },
+  "summary": "Interviews and trial records examine how sensory integration therapy was delivered and experienced in SenITA.",
+  "preview": {
+    "kind": "image",
+    "url": "../thumbnails/cceb98df-0366-5c61-9f34-7b6bbee20e8f.jpg",
+    "alt": "First page of the published paper",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://wrap.warwick.ac.uk/id/eprint/183466/1/s13063-024-07957-6.pdf",
+    "changes": "First page rendered as a reduced-resolution image"
+  }
+}

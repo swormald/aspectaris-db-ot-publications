@@ -1,0 +1,46 @@
+{
+  "id": "e7931d96-2507-55aa-abb0-989caa1d22b3",
+  "title": "An Integrated Ayres Sensory Integration® and CO-OP Approach for Children with Autism: A Randomized Controlled Trial",
+  "year": 2026,
+  "author": "Çorakcı Yazıcıoğlu and Bumin",
+  "design": "Randomized controlled trial",
+  "age": "7–11 years",
+  "strategy": "Ayres Sensory Integration",
+  "population": "Autism and sensory differences",
+  "outcome": "Occupational performance, routines, and executive function",
+  "source": "https://www.mdpi.com/2227-9067/13/11/1562",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "80843a5a-5763-5835-a310-45444e5b1ba8",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://www.mdpi.com/2227-9067/13/11/1562"
+    },
+    {
+      "id": "4336b46a-7aeb-5093-8e6d-a8e8aa4c5f04",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://www.mdpi.com/2227-9067/13/11/1562"
+    }
+  ],
+  "identifiers": {
+    "pmid": "43089694"
+  },
+  "access": "Archived PDF",
+  "pdf_asset": {
+    "path": "data/pdfs/atlas-coop.pdf",
+    "source": "https://www.mdpi.com/2227-9067/13/11/1562/pdf",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "52b84d08960b42c5c1ac036b4369446d0b9d9ae49192d08feb98bf1cddf673d7",
+    "changes": "None"
+  },
+  "summary": "Compares sensory integration alone with sensory integration plus a goal-focused occupational therapy approach for children ages 7–11.",
+  "preview": {
+    "kind": "image",
+    "url": "../thumbnails/e7931d96-2507-55aa-abb0-989caa1d22b3.jpg",
+    "alt": "First page of the published paper",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.mdpi.com/2227-9067/13/11/1562/pdf",
+    "changes": "First page rendered as a reduced-resolution image"
+  }
+}

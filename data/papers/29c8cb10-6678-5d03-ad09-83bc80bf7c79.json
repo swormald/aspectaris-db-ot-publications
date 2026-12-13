@@ -8,7 +8,7 @@
   "strategy": "Multisensory environment",
   "population": "Autism and sensory differences",
   "outcome": "Sensory behavior",
-  "source": "https://pubmed.ncbi.nlm.nih.gov/39064201/",
+  "source": "https://www.mdpi.com/2077-0383/13/14/4162",
   "pdf": null,
   "organizations": [
     {
@@ -19,5 +19,23 @@
   ],
   "identifiers": {
     "pmid": "39064201"
+  },
+  "pdf_asset": {
+    "path": "data/pdfs/messina-pilot.pdf",
+    "source": "https://www.mdpi.com/2077-0383/13/14/4162/pdf",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "6e6ff3f3beab898d9ddb644042ae7e7eec224346407882c43ab72a59b2037a7e",
+    "changes": "None"
+  },
+  "access": "Archived PDF",
+  "summary": "Study focus: Sensory behavior.",
+  "preview": {
+    "kind": "image",
+    "url": "../thumbnails/29c8cb10-6678-5d03-ad09-83bc80bf7c79.jpg",
+    "alt": "First page of the published paper",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.mdpi.com/2077-0383/13/14/4162/pdf",
+    "changes": "First page rendered as a reduced-resolution image"
   }
 }

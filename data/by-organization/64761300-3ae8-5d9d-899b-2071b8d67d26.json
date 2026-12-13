@@ -1,5 +1,17 @@
 [
   {
+    "id": "16f0149f-2b22-552d-a25b-b539c188a667",
+    "title": "Weighted Vests for Children with Autism",
+    "year": 2010,
+    "author": "Sandra Hodgetts",
+    "design": "Doctoral thesis",
+    "age": "3–10 years",
+    "strategy": "Weighted vest",
+    "population": "Autism and sensory differences",
+    "access": "Source PDF",
+    "summary": "Study focus: Classroom participation, behavior, and heart rate."
+  },
+  {
     "id": "b7618fde-f4ca-5ea1-86d6-fc937f64118c",
     "title": "Weighted vests, stereotyped behaviors and arousal in children with autism",
     "year": 2011,
@@ -7,6 +19,8 @@
     "design": "Small-sample randomized blinded study",
     "age": "Children",
     "strategy": "Weighted vest",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Classroom behavior and heart rate."
   }
 ]

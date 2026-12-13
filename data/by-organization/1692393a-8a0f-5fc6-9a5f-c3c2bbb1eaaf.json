@@ -1,5 +1,17 @@
 [
   {
+    "id": "48650650-0cc1-5bf3-aeda-04c0d2595e2a",
+    "title": "Snuggledown: Use of sensory blankets for children with autistic spectrum disorder",
+    "year": 2011,
+    "author": "ISRCTN Registry; Gringras, study contact",
+    "design": "Trial registration",
+    "age": "5–16 years (eligibility)",
+    "strategy": "Weighted blanket",
+    "population": "Autism and sensory differences",
+    "access": "Source PDF",
+    "summary": "Study focus: Study design and eligibility for the weighted-blanket trial."
+  },
+  {
     "id": "c7eee7a0-24f6-5b0b-a0f3-1e7b5eb7ee14",
     "title": "Weighted blankets and sleep in autistic children",
     "year": 2014,
@@ -7,6 +19,8 @@
     "design": "Randomized crossover trial",
     "age": "5–16 years 10 months",
     "strategy": "Weighted blanket",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Sleep."
   }
 ]

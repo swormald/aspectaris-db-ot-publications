@@ -1,0 +1,42 @@
+{
+  "id": "7a4f78ee-07ee-534a-bae5-43c638e67288",
+  "title": "Sensory integration therapy versus usual care for sensory processing difficulties in autism spectrum disorder in children: study protocol for a pragmatic randomised controlled trial",
+  "year": 2019,
+  "author": "Randell et al.",
+  "design": "Trial protocol",
+  "age": "4–11 years (eligibility)",
+  "strategy": "Sensory integration therapy",
+  "population": "Autism and sensory differences",
+  "outcome": "Planned behavioral, adaptive, and social outcomes",
+  "source": "https://link.springer.com/article/10.1186/s13063-019-3205-y",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "c6ac129c-c89e-5c45-97dc-b262af00106d",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://link.springer.com/article/10.1186/s13063-019-3205-y"
+    }
+  ],
+  "identifiers": {
+    "doi": "10.1186/s13063-019-3205-y"
+  },
+  "access": "Archived PDF",
+  "study": "SenITA",
+  "pdf_asset": {
+    "path": "data/pdfs/senita-protocol.pdf",
+    "source": "https://link.springer.com/content/pdf/10.1186/s13063-019-3205-y.pdf",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "302dc931c79045b527db5e58af7c172037363d0985139f5dd7fc63aeaa8cb81e",
+    "changes": "None"
+  },
+  "summary": "Study focus: Planned behavioral, adaptive, and social outcomes.",
+  "preview": {
+    "kind": "image",
+    "url": "../thumbnails/7a4f78ee-07ee-534a-bae5-43c638e67288.jpg",
+    "alt": "First page of the published paper",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://link.springer.com/content/pdf/10.1186/s13063-019-3205-y.pdf",
+    "changes": "First page rendered as a reduced-resolution image"
+  }
+}

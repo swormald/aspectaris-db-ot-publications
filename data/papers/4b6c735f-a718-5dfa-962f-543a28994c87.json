@@ -1,0 +1,25 @@
+{
+  "id": "4b6c735f-a718-5dfa-962f-543a28994c87",
+  "title": "A Comparative Trial of Occupational Therapy Using Ayres Sensory Integration and Applied Behavior Analysis Interventions for Autistic Children",
+  "year": 2025,
+  "author": "Schaaf et al.",
+  "design": "Comparative randomized trial",
+  "age": "Children",
+  "strategy": "Ayres Sensory Integration",
+  "population": "Autism and sensory differences",
+  "outcome": "Individualized goals and daily living skills",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/40815044/",
+  "pdf": null,
+  "organizations": [
+    {
+      "id": "376388a6-3c8f-5035-88ee-87830372e1c4",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40815044/"
+    }
+  ],
+  "identifiers": {
+    "pmid": "40815044"
+  },
+  "access": "Publisher access",
+  "summary": "Study focus: Individualized goals and daily living skills."
+}

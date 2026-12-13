@@ -7,6 +7,32 @@
     "design": "Preliminary intervention study",
     "age": "Children",
     "strategy": "Auditory accommodation",
-    "population": "Autism and sensory differences"
+    "population": "Autism and sensory differences",
+    "access": "Source PDF",
+    "summary": "Study focus: Auditory hyperreactivity."
+  },
+  {
+    "id": "1a00debf-e196-57d8-95df-c88c399747a2",
+    "title": "Therapy and support for children with autism spectrum disorder",
+    "year": 2013,
+    "author": "Ryoichiro Iwanaga",
+    "design": "Narrative review (Japanese)",
+    "age": "Children",
+    "strategy": "Evidence review",
+    "population": "Autism and sensory differences",
+    "access": "Source PDF",
+    "summary": "Study focus: Sensory processing, motor coordination, and rehabilitation approaches."
+  },
+  {
+    "id": "8bb3e417-b182-5807-9b1c-b7072d302186",
+    "title": "Pilot study: efficacy of sensory integration therapy for Japanese children with high-functioning autism spectrum disorder",
+    "year": 2014,
+    "author": "Iwanaga et al.",
+    "design": "Nonrandomized pilot study",
+    "age": "Mean 4 years 8 months at start",
+    "strategy": "Sensory integration therapy",
+    "population": "Autism and sensory differences",
+    "access": "Publisher access",
+    "summary": "Study focus: Sensory, motor, and developmental assessment outcomes."
   }
 ]

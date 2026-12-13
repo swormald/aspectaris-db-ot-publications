@@ -1,0 +1,25 @@
+{
+  "id": "1a00debf-e196-57d8-95df-c88c399747a2",
+  "title": "Therapy and support for children with autism spectrum disorder",
+  "year": 2013,
+  "author": "Ryoichiro Iwanaga",
+  "design": "Narrative review (Japanese)",
+  "age": "Children",
+  "strategy": "Evidence review",
+  "population": "Autism and sensory differences",
+  "outcome": "Sensory processing, motor coordination, and rehabilitation approaches",
+  "source": "https://www.jstage.jst.go.jp/article/jsbpjjpp/24/4/24_252/_article/-char/en",
+  "pdf": "https://www.jstage.jst.go.jp/article/jsbpjjpp/24/4/24_252/_pdf/-char/en",
+  "organizations": [
+    {
+      "id": "603c77cd-e3c1-56e1-a0fc-5fcf1932d190",
+      "role": "Research affiliation or study collaborator",
+      "source": "https://www.jstage.jst.go.jp/article/jsbpjjpp/24/4/24_252/_article/-char/en"
+    }
+  ],
+  "identifiers": {
+    "doi": "10.11249/jsbpjjpp.24.4_252"
+  },
+  "access": "Source PDF",
+  "summary": "Study focus: Sensory processing, motor coordination, and rehabilitation approaches."
+}
