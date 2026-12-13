@@ -19,3 +19,7 @@ SHA-256 digest in the record. These copies are unchanged.
 A `preview` with `kind: "image"` points to a cover or representative image.
 Organization-index image URLs resolve relative to that index. Archived
 article covers are reduced-resolution renders of the first pages.
+
+Set `embed: false` on a record when its source restricts embedded viewing.
+The paper viewer still links directly to the source and independently
+displays any available PDF.

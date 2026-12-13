@@ -42,5 +42,6 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "source": "https://iris.unipa.it/retrieve/e3ad8928-a1c7-da0e-e053-3705fe0a2b96/children-09-00393-v2.pdf",
     "changes": "First page rendered as a reduced-resolution image"
-  }
+  },
+  "embed": false
 }
