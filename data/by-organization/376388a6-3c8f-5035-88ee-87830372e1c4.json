@@ -5,11 +5,19 @@
     "year": 2019,
     "author": "Schoen et al.",
     "design": "Systematic review",
-    "age": "Children",
+    "age": "4–12 years (scope of review)",
     "strategy": "Ayres Sensory Integration",
     "population": "Autism and sensory differences",
-    "access": "Open full text",
-    "summary": "Study focus: Participation and functional outcomes."
+    "access": "Archived PDF",
+    "summary": "A systematic review of Ayres Sensory Integration studies that applied Council for Exceptional Children evidence standards.",
+    "preview": {
+      "kind": "image",
+      "url": "../thumbnails/ebf89d45-8178-518d-a599-38a58515e891.jpg",
+      "alt": "First page of the Schoen review",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6590432.1/PMC6590432.1.pdf",
+      "changes": "First page rendered as a reduced-resolution image"
+    }
   },
   {
     "id": "b0777d8a-e845-556d-aebf-5796c74ab2f5",
